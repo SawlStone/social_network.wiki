@@ -6,6 +6,7 @@ method: `GET`
 
 endpoint: `api/analytics/user_activity/`
 
+authorization: `JWT <token>`
 
 ##### Response Success
 
