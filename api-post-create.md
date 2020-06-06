@@ -6,6 +6,8 @@ method: `POST`
 
 endpoint: `api/post/create/`
 
+authorization: JWT <token>
+
 params: 
 ```json
 {
