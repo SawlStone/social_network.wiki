@@ -6,6 +6,8 @@ method: `GET`
 
 endpoint: `api/analytics/like/`
 
+authorization: `JWT <token>`
+
 params: 
 ```date_from=2020-06-02&date_to=2020-06-06```
 
