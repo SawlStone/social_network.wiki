@@ -8,6 +8,8 @@ method: `POST`
 
 endpoint: `api/post/like/`
 
+authorization: `JWT <token>`
+
 params: 
 ```json
 {
